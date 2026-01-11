@@ -1,0 +1,6 @@
+version=1
+id=3643080751
+title=VoiceMute
+description=Mutes players on different Z-levels so you can roleplay multi-floor buildings without hearing voice chat through floors and ceilings.
+tags=Build 41
+visibility=unlisted
